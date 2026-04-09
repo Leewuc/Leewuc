@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>자기소개서 (Self-Introduction)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#625f58",
+                        "secondary-container": "#e7e2d9",
+                        "outline-variant": "#acb3b4",
+                        "primary-container": "#d4e3ff",
+                        "surface-variant": "#dde4e5",
+                        "on-background": "#2d3435",
+                        "on-surface": "#2d3435",
+                        "inverse-surface": "#0c0f0f",
+                        "background": "#f9f9f9",
+                        "primary-dim": "#005398",
+                        "surface-container-low": "#f2f4f4",
+                        "surface-bright": "#f9f9f9",
+                        "surface-container-high": "#e4e9ea",
+                        "on-primary-fixed-variant": "#005ca8",
+                        "on-tertiary-fixed-variant": "#54516d",
+                        "surface-container": "#ebeeef",
+                        "on-tertiary-fixed": "#38354f",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#d9d4cb",
+                        "on-secondary-container": "#54514b",
+                        "inverse-on-surface": "#9c9d9d",
+                        "on-tertiary": "#fcf7ff",
+                        "tertiary-container": "#d8d3f4",
+                        "surface-container-highest": "#dde4e5",
+                        "on-surface-variant": "#596061",
+                        "surface-dim": "#d3dbdd",
+                        "tertiary-fixed": "#d8d3f4",
+                        "on-error": "#fff7f6",
+                        "error-container": "#fe8983",
+                        "primary-fixed-dim": "#bcd6ff",
+                        "secondary-fixed": "#e7e2d9",
+                        "primary": "#005fad",
+                        "outline": "#757c7d",
+                        "on-secondary": "#fef8ef",
+                        "on-secondary-fixed": "#413f39",
+                        "on-primary-fixed": "#004077",
+                        "primary-fixed": "#d4e3ff",
+                        "on-tertiary-container": "#4b4863",
+                        "secondary-dim": "#55534c",
+                        "on-secondary-fixed-variant": "#5e5b54",
+                        "error-dim": "#4e0309",
+                        "on-primary": "#f6f7ff",
+                        "tertiary-fixed-dim": "#cac6e6",
+                        "tertiary": "#5f5c78",
+                        "tertiary-dim": "#53506b",
+                        "surface": "#f9f9f9",
+                        "surface-tint": "#005fad",
+                        "error": "#9f403d",
+                        "on-primary-container": "#005397",
+                        "inverse-primary": "#499dfe",
+                        "on-surface-variant": "#596061",
+                        "on-error-container": "#752121"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-container">
+<aside class="h-screen w-64 fixed left-0 top-0 bg-slate-50 dark:bg-slate-900 tonal-shift-no-border flex flex-col gap-1 p-4 hidden md:flex z-40">
+<div class="mb-8 px-3">
+<h1 class="font-bold text-slate-800 dark:text-slate-100 font-inter text-sm">Workspace</h1>
+<p class="text-on-surface-variant text-xs">Personal Atelier</p>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 text-slate-600 dark:text-slate-400 px-3 py-2 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-md transition-all duration-200 ease-out font-inter text-sm" href="#">
+<span class="material-symbols-outlined text-lg">home</span>
+<span>Home</span>
+</a>
+<a class="flex items-center gap-3 bg-white dark:bg-slate-800 text-blue-700 dark:text-blue-400 rounded-md font-medium px-3 py-2 shadow-sm transition-all duration-200 ease-out font-inter text-sm" href="#">
+<span class="material-symbols-outlined text-lg">folder_open</span>
+<span>Projects</span>
+</a>
+<a class="flex items-center gap-3 text-slate-600 dark:text-slate-400 px-3 py-2 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-md transition-all duration-200 ease-out font-inter text-sm" href="#">
+<span class="material-symbols-outlined text-lg">sticky_note_2</span>
+<span>Notes</span>
+</a>
+<a class="flex items-center gap-3 text-slate-600 dark:text-slate-400 px-3 py-2 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-md transition-all duration-200 ease-out font-inter text-sm" href="#">
+<span class="material-symbols-outlined text-lg">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+</aside>
+<main class="md:ml-64 min-h-screen pb-24">
+<header class="sticky top-0 z-50 flex items-center justify-between px-6 py-3 w-full bg-white/80 dark:bg-slate-950/80 backdrop-blur-md no-border shadow-[0_12px_32px_rgba(45,52,53,0.04)]">
+<div class="flex items-center gap-4">
+<span class="text-lg font-bold text-slate-900 dark:text-slate-50 font-inter tracking-tight">Personal Portfolio</span>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden sm:flex items-center gap-6">
+<a class="text-slate-500 dark:text-slate-400 font-inter tracking-tight font-medium text-sm hover:text-blue-600 dark:hover:text-blue-300 transition-colors" href="#">Portfolio</a>
+<a class="text-blue-700 dark:text-blue-400 font-semibold font-inter tracking-tight text-sm hover:text-blue-600 dark:hover:text-blue-300 transition-colors" href="#">Journal</a>
+<a class="text-slate-500 dark:text-slate-400 font-inter tracking-tight font-medium text-sm hover:text-blue-600 dark:hover:text-blue-300 transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="p-2 text-slate-500 hover:text-blue-600 scale-95 duration-150 ease-in-out">
+<span class="material-symbols-outlined">share</span>
+</button>
+<button class="p-2 text-slate-500 hover:text-blue-600 scale-95 duration-150 ease-in-out">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+</div>
+</header>
+<div class="relative h-64 w-full overflow-hidden">
+<img alt="Minimalistic abstract landscape" class="w-full h-full object-cover" data-alt="a minimalist abstract mountain range at dawn with soft pastel gradients of blue and lavender and ethereal atmospheric haze" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZbbykW3Knr05B528728abl8c2hX1_yPgKlVvUdfXohhIj5vucow7r_F7oZ5IsCbaxEH72p8a5hUteURYp1_RkGaoJOLdiamsoJaOxOzd1HZLA5ILyKP5F2_2EtNdBva_oaAnKf30i1XxlSoSOxE0mAO2MBEJmjLlt3_4q5Y5lhf_gyNYkEvRH_xCuLwgcEI3MAk6Xy53k3DV33ufv5jiAdZSn49xM2H4wG5vDmTKbQVCtlVwa7805n8oS0yphx4ri0EOQgec1pW7J"/>
+</div>
+<div class="max-w-4xl mx-auto px-6 sm:px-12 relative">
+<div class="absolute -top-12 left-10 text-7xl sm:text-8xl drop-shadow-sm select-none">
+            📝
+        </div>
+<div class="pt-20 mb-12">
+<h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-on-surface mb-2">자기소개서 (Self-Introduction)</h1>
+<p class="text-on-surface-variant font-medium opacity-60">Last updated: May 2024</p>
+</div>
+<div class="mb-12 flex flex-col sm:flex-row items-center gap-8">
+<div class="w-32 h-32 rounded-full bg-surface-container-high flex flex-col items-center justify-center border-2 border-dashed border-outline-variant group cursor-pointer hover:bg-surface-container-highest transition-colors shrink-0">
+<span class="material-symbols-outlined text-outline-variant text-3xl group-hover:text-primary transition-colors">add_a_photo</span>
+<span class="text-[10px] font-bold text-on-surface-variant mt-1 uppercase tracking-tighter">Upload Photo</span>
+</div>
+<div class="text-center sm:text-left">
+<h2 class="text-2xl font-bold tracking-tight">안녕하세요, 김지수입니다.</h2>
+<p class="text-on-surface-variant mt-2 leading-relaxed">경험의 본질을 꿰뚫는 디자인을 고민합니다.</p>
+</div>
+</div>
+<section class="mb-16">
+<div class="flex items-center gap-2 mb-6 group">
+<span class="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform">person_outline</span>
+<h2 class="text-2xl font-bold tracking-tight">인적 사항 (Personal Info)</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_32px_rgba(45,52,53,0.06)] outline-variant outline-[1px] outline opacity-100 border-none">
+<p class="text-xs uppercase tracking-widest text-on-surface-variant font-bold mb-4">이름 (Name)</p>
+<p class="text-lg font-medium text-on-surface">김지수 (Jisoo Kim)</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_32px_rgba(45,52,53,0.06)] outline-variant outline-[1px] outline opacity-100 border-none">
+<p class="text-xs uppercase tracking-widest text-on-surface-variant font-bold mb-4">연락처 (Contact)</p>
+<p class="text-lg font-medium text-on-surface">jisoo.kim@atelier.com</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_32px_rgba(45,52,53,0.06)] outline-variant outline-[1px] outline opacity-100 border-none">
+<p class="text-xs uppercase tracking-widest text-on-surface-variant font-bold mb-4">희망 직무 (Role)</p>
+<p class="text-lg font-medium text-on-surface">Product Designer</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-[0_12px_32px_rgba(45,52,53,0.06)] outline-variant outline-[1px] outline opacity-100 border-none">
+<p class="text-xs uppercase tracking-widest text-on-surface-variant font-bold mb-4">병역 (Military Service)</p>
+<p class="text-lg font-medium text-on-surface">군필 (육군 병장 만기전역)</p>
+</div>
+</div>
+</section>
+<section class="mb-16">
+<div class="flex items-center gap-2 mb-6 group">
+<span class="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform">auto_awesome</span>
+<h2 class="text-2xl font-bold tracking-tight">자기소개 (About Me)</h2>
+</div>
+<div class="bg-surface-container-low p-8 rounded-xl border-l-4 border-primary">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-3xl shrink-0" data-weight="fill">lightbulb</span>
+<div class="space-y-4">
+<p class="text-lg leading-relaxed text-on-surface italic">
+                            "사용자 경험을 넘어 정서적 교감을 디자인하는 것을 목표로 합니다."
+                        </p>
+<p class="text-on-surface-variant leading-relaxed">
+                            이곳에 내용을 입력하세요... 복잡한 문제를 단순하고 우아한 해결책으로 풀어내는 것을 즐깁니다. 단순히 눈에 보이는 아름다움을 넘어, 기능적 완성도와 사용자의 감성적 만족이 만나는 접점을 찾기 위해 노력합니다.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<section class="mb-16">
+<div class="flex items-center gap-2 mb-6 group">
+<span class="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform">bolt</span>
+<h2 class="text-2xl font-bold tracking-tight">기술 스택 (Skills)</h2>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_12px_32px_rgba(45,52,53,0.04)] outline-variant/10 outline-[1px] outline">
+<h3 class="text-sm font-bold uppercase tracking-widest text-on-surface-variant mb-4">Core Competencies</h3>
+<div class="flex flex-wrap gap-2">
+<span class="bg-primary-container text-on-primary-container px-4 py-1.5 rounded-full text-sm font-medium">Figma</span>
+<span class="bg-primary-container text-on-primary-container px-4 py-1.5 rounded-full text-sm font-medium">UI/UX Design</span>
+<span class="bg-primary-container text-on-primary-container px-4 py-1.5 rounded-full text-sm font-medium">Design System</span>
+<span class="bg-primary-container text-on-primary-container px-4 py-1.5 rounded-full text-sm font-medium">Prototyping</span>
+<span class="bg-primary-container text-on-primary-container px-4 py-1.5 rounded-full text-sm font-medium">User Research</span>
+<span class="bg-primary-container text-on-primary-container px-4 py-1.5 rounded-full text-sm font-medium">Adobe Creative Cloud</span>
+<span class="bg-primary-container text-on-primary-container px-4 py-1.5 rounded-full text-sm font-medium">HTML/CSS</span>
+</div>
+</div>
+</section>
+<section class="mb-16">
+<div class="flex items-center gap-2 mb-6 group">
+<span class="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform">work_history</span>
+<h2 class="text-2xl font-bold tracking-tight">프로젝트 경험 (Project Experience)</h2>
+</div>
+<div class="space-y-10">
+<div class="group relative bg-surface-container-lowest p-8 rounded-2xl shadow-[0_12px_32px_rgba(45,52,53,0.04)] outline-variant/10 outline-[1px] outline">
+<div class="flex flex-col sm:flex-row justify-between items-start mb-6 gap-2">
+<div>
+<h3 class="text-xl font-bold text-on-surface">Creative Atelier Co. - Design System Reboot</h3>
+<p class="text-sm text-on-surface-variant font-medium mt-1">Lead Designer | 2021.03 - Present</p>
+</div>
+<span class="bg-surface-container-high px-3 py-1 rounded text-xs font-bold text-on-surface-variant whitespace-nowrap uppercase tracking-wider">Corporate Project</span>
+</div>
+<div class="space-y-6">
+<div>
+<h4 class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Description</h4>
+<p class="text-on-surface-variant leading-relaxed">회사의 파편화된 디자인 자산을 통합하고, 개발 협업 효율을 30% 이상 향상시키기 위한 전사 디자인 시스템 구축 프로젝트입니다.</p>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Role &amp; Contributions</h4>
+<ul class="list-none space-y-2">
+<li class="flex gap-2 text-on-surface-variant text-sm leading-relaxed"><span class="text-primary font-bold">·</span><span>Figma 기반의 아토믹 디자인 시스템 설계 및 전반적인 가이드라인 수립</span></li>
+<li class="flex gap-2 text-on-surface-variant text-sm leading-relaxed"><span class="text-primary font-bold">·</span><span>React 기반 컴포넌트 라이브러리와 디자인 토큰 연동 구조 설계</span></li>
+<li class="flex gap-2 text-on-surface-variant text-sm leading-relaxed"><span class="text-primary font-bold">·</span><span>사내 디자이너 및 개발자 대상 시스템 활용 교육 및 온보딩 진행</span></li>
+</ul>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Key Achievements</h4>
+<p class="text-sm text-on-surface-variant font-medium bg-primary-container/20 p-4 rounded-lg border-l-4 border-primary/30">디자인 및 개발 소요 시간 평균 25% 단축, 전사 프로덕트 간 시각적 일관성 100% 확보.</p>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Tech Stack</h4>
+<div class="flex flex-wrap gap-2">
+<span class="text-[11px] font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">Figma</span>
+<span class="text-[11px] font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">Storybook</span>
+<span class="text-[11px] font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">Tailwind CSS</span>
+<span class="text-[11px] font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">Style Dictionary</span>
+</div>
+</div>
+</div>
+</div>
+<div class="group relative bg-surface-container-lowest p-8 rounded-2xl shadow-[0_12px_32px_rgba(45,52,53,0.04)] outline-variant/10 outline-[1px] outline">
+<div class="flex flex-col sm:flex-row justify-between items-start mb-6 gap-2">
+<div>
+<h3 class="text-xl font-bold text-on-surface">Minimalist Shopping Experience</h3>
+<p class="text-sm text-on-surface-variant font-medium mt-1">Product Designer | 2019.06 - 2020.12</p>
+</div>
+<span class="bg-surface-container-high px-3 py-1 rounded text-xs font-bold text-on-surface-variant whitespace-nowrap uppercase tracking-wider">Application</span>
+</div>
+<div class="space-y-6">
+<div>
+<h4 class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Description</h4>
+<p class="text-on-surface-variant leading-relaxed">복잡한 결제 과정을 간소화하여 사용자 이탈률을 낮추는 데 집중한 이커머스 모바일 앱 리뉴얼 프로젝트입니다.</p>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Role &amp; Contributions</h4>
+<ul class="list-none space-y-2">
+<li class="flex gap-2 text-on-surface-variant text-sm leading-relaxed"><span class="text-primary font-bold">·</span><span>사용자 인터뷰 및 UT를 통한 퍼널 이탈 지점 파악</span></li>
+<li class="flex gap-2 text-on-surface-variant text-sm leading-relaxed"><span class="text-primary font-bold">·</span><span>체크아웃 프로세스 5단계에서 3단계로 간소화하는 UI 설계</span></li>
+</ul>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Key Achievements</h4>
+<p class="text-sm text-on-surface-variant font-medium bg-primary-container/20 p-4 rounded-lg border-l-4 border-primary/30">장바구니 결제 전환율(Conversion Rate) 15% 상승 기록.</p>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-widest text-primary mb-2">Tech Stack</h4>
+<div class="flex flex-wrap gap-2">
+<span class="text-[11px] font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">Sketch</span>
+<span class="text-[11px] font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">Principle</span>
+<span class="text-[11px] font-bold px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant">Zeplin</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="mb-16">
+<div class="flex items-center gap-2 mb-6 group">
+<span class="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform">school</span>
+<h2 class="text-2xl font-bold tracking-tight">학력 (Education)</h2>
+</div>
+<div class="max-w-2xl">
+<ul class="space-y-6">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary mt-1">history_edu</span>
+<div>
+<p class="font-bold">University Name (20XX - 20XX)</p>
+<p class="text-sm text-on-surface-variant">Major / Degree</p>
+<p class="text-sm mt-1 text-on-surface-variant italic">이곳에 내용을 입력하세요...</p>
+</div>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary mt-1">history_edu</span>
+<div>
+<p class="font-bold">High School Name (20XX - 20XX)</p>
+<p class="text-sm text-on-surface-variant">Additional Context or Achievements</p>
+<p class="text-sm mt-1 text-on-surface-variant italic">이곳에 내용을 입력하세요...</p>
+</div>
+</li>
+</ul>
+</div>
+</section>
+<section class="mb-16">
+<div class="flex items-center gap-2 mb-6 group">
+<span class="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform">badge</span>
+<h2 class="text-2xl font-bold tracking-tight">경력 (Experience)</h2>
+</div>
+<div class="max-w-2xl">
+<ul class="space-y-6">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary mt-1">corporate_fare</span>
+<div>
+<p class="font-bold">Company Name (20XX.XX - Present)</p>
+<p class="text-sm text-on-surface-variant">Job Title / Department</p>
+<p class="text-sm mt-1 text-on-surface-variant italic">주요 담당 업무 및 성과를 간단히 입력하세요...</p>
+</div>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-primary mt-1">corporate_fare</span>
+<div>
+<p class="font-bold">Previous Company (20XX.XX - 20XX.XX)</p>
+<p class="text-sm text-on-surface-variant">Job Title / Department</p>
+<p class="text-sm mt-1 text-on-surface-variant italic">수행했던 직무와 기여한 내용을 입력하세요...</p>
+</div>
+</li>
+</ul>
+</div>
+</section>
+<section class="mb-20">
+<div class="flex items-center gap-2 mb-6 group">
+<span class="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform">flag</span>
+<h2 class="text-2xl font-bold tracking-tight">지원 동기 및 포부 (Motivation &amp; Goals)</h2>
+</div>
+<div class="space-y-8">
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-[0_12px_32px_rgba(45,52,53,0.04)] outline-variant/10 outline-[1px] outline">
+<h4 class="font-bold mb-3 text-primary">지원 동기</h4>
+<p class="text-on-surface-variant leading-relaxed mb-4">이곳에 지원 동기를 입력하세요... 브랜드의 가치와 저의 디자인 철학이 어떻게 일치하는지, 왜 이 곳에서 함께 성장하고 싶은지를 서술해 주세요.</p>
+<div class="h-[1px] bg-surface-container-high w-full my-6"></div>
+<h4 class="font-bold mb-3 text-primary">입사 후 포부</h4>
+<p class="text-on-surface-variant leading-relaxed">이곳에 입사 후 포부를 입력하세요... 단기적인 목표와 장기적인 비전, 그리고 팀에 어떤 긍정적인 영향을 미치고 싶은지를 구체적으로 작성해 주세요.</p>
+</div>
+</div>
+</section>
+</div>
+<footer class="flex flex-col items-center justify-center gap-6 mt-20 w-full py-16 bg-white dark:bg-slate-950 tonal-nesting-bg-shift">
+<div class="flex gap-8">
+<a class="text-slate-400 dark:text-slate-600 text-xs uppercase tracking-widest font-medium hover:text-slate-900 dark:hover:text-slate-50 transition-colors opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="text-slate-400 dark:text-slate-600 text-xs uppercase tracking-widest font-medium hover:text-slate-900 dark:hover:text-slate-50 transition-colors opacity-80 hover:opacity-100" href="#">Terms</a>
+<a class="text-slate-400 dark:text-slate-600 text-xs uppercase tracking-widest font-medium hover:text-slate-900 dark:hover:text-slate-50 transition-colors opacity-80 hover:opacity-100" href="#">RSS</a>
+</div>
+<p class="text-slate-400 dark:text-slate-600 text-xs uppercase tracking-widest font-medium">Built with Editorial Intent © 2024</p>
+</footer>
+</main>
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-md flex items-center justify-around py-3 px-6 shadow-[0_-4px_16px_rgba(0,0,0,0.05)] z-50">
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium uppercase tracking-tighter">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-blue-700" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">folder_open</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Projects</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">sticky_note_2</span>
+<span class="text-[10px] font-medium uppercase tracking-tighter">Notes</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-medium uppercase tracking-tighter">Settings</span>
+</a>
+</nav>
+</body></html>
